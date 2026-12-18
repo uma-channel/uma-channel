@@ -3,7 +3,7 @@
 
 マイクラのDP/RP/PL/MOD/MAP等を主に制作しています。
 ## 📫 Contact
-Website : https://clpc.club
+Website : https://clpc.club , https://chp.clpc.club
 
 Discord : https://dsc.gg/clpc
 
