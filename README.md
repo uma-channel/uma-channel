@@ -1,15 +1,16 @@
-# 🚀 About Me
-### マイクラJE･BEサーバー所有/開発者。
-### マイクラのDP/RP/PL/MOD/MAP等を主に制作しています。
+## 🚀 About Me
+マイクラJE･BEサーバー所有/開発者。
 
-# 📫 Contact
-### Website : https://clpc.club
-### Discord : https://dsc.gg/clpc
-### YouTube : https://youtube.com/@UMA_ModCreator
-### X(Twitter): https://x.com/@UMA_ModCreator
+マイクラのDP/RP/PL/MOD/MAP等を主に制作しています。
+## 📫 Contact
+Website : https://clpc.club
 
-# 💻 Development environment
+Discord : https://dsc.gg/clpc
 
+YouTube : https://youtube.com/@UMA_ModCreator
+
+X(Twitter): https://x.com/@UMA_ModCreator
+## 💻 Development environment
 **Languages**
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -38,5 +39,5 @@
   <img src="https://img.shields.io/badge/Squarespace-000000?style=for-the-badge&logo=squarespace&logoColor=white" alt="Squarespace" />
 </p>
 
-# 📜 License
-### https://clpc.club/tos
+## 📜 License
+https://clpc.club/tos
